@@ -1,0 +1,41 @@
+.main {
+  display: flex;
+  flex-direction: row;
+  position: fixed;
+  height: 100vh;
+}
+.textbox {
+  display: grid;
+  justify-items: end;
+  justify-content: center;
+}
+.box {
+  display: grid;
+  justify-items: start;
+  align-items: center;
+  justify-content: start;
+  align-content: center;
+}
+.text-box {
+  height: 300px;
+}
+
+.list-main {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+  list-style-type: none;
+  padding-top: 1rem;
+}
+.list {
+  border-radius: 2rem;
+  padding-block: 1rem;
+  width: 50%;
+  padding-left: 1rem;
+  background-color: #14101096;
+  color: white;
+}
+.list:hover{
+    background-color: #352e2e96;
+}
+
